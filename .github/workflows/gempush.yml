@@ -10,10 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v3
-    - name: Set up Ruby 3.0.0
+    - name: Set up Ruby 3.0.7
       uses: actions/setup-ruby@v1
       with:
-        version: 3.0.0
+        version: 3.0.7
     - name: Publish to GitHub
       uses: jstastny/publish-gem-to-github@master
       with:
@@ -25,10 +25,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v2
-    - name: Set up Ruby 3.0.0
+    - name: Set up Ruby 3.0.7
       uses: actions/setup-ruby@v1
       with:
-        version: 3.0.0
+        version: 3.0.7
     - name: Publish to RubyGems
       run: |
         mkdir -p $HOME/.gem
